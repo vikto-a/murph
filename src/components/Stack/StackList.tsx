@@ -1,4 +1,4 @@
-import { Card, CardHeader, Empty, StackItem } from "@components";
+import { Card, CardHeader, Empty, StackCreate, StackItem } from "@components";
 import { Switch } from "@headlessui/react";
 import { IconChecklist, IconEdit } from "@tabler/icons";
 import { useState } from "react";
@@ -46,6 +46,8 @@ export const StackList = () => {
       ) : (
         "loading..."
       )}
+
+      {editable && <StackCreate />}
     </Card>
   );
 };

@@ -46,7 +46,7 @@ export const StackItem = ({
           <Switch checked={stackCompleted} as={Fragment}>
             {({ checked }) => (
               <button
-                disabled={completeStack.isLoading || incompleteStack.isLoading}
+                disabled={isLoading}
                 onClick={() => {
                   if (stackCompleted) {
                     incompleteStack.mutate({
@@ -76,7 +76,7 @@ export const StackItem = ({
           </Switch>
         )}
 
-        <h3 className="text-lg text-stone-100">{name}</h3>
+        <h3 className="flex-1 text-lg text-stone-100">{name}</h3>
         {edit && (
           <Btn
             onClick={() => deleteStack.mutate(id)}
@@ -86,7 +86,7 @@ export const StackItem = ({
             square
             disabled={isLoading}
           >
-            Delete
+            Delete Stack
           </Btn>
         )}
       </div>
