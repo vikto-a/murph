@@ -42,7 +42,7 @@ export const MoodList = () => {
           ) : (
             <>
               {!editable && (
-                <Empty message="No Moods">
+                <Empty message="No Data">
                   <Btn icon={IconPlus} onClick={() => setEditable(true)}>
                     Log Mood
                   </Btn>
